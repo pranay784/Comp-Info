@@ -1,0 +1,8 @@
+
+{
+  "name": "Gemini Business Intelligence Explorer",
+  "description": "An intelligent application that uses Gemini with Google Maps and Google Search grounding to provide detailed information about businesses in any specified location and industry.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
